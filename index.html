@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>NOIRÉ — Modern Luxury</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">NOIRÉ</div>
+
+    <nav>
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#newsletter">Subscribe</a>
+
+      <div class="cart-icon" id="cartIcon">
+        🛒 <span id="cartCount">0</span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>DEFINED BY SHADOW.</h1>
+      <p>Modern silhouettes crafted for presence.</p>
+      <a href="#collection" class="btn-primary">Explore Collection</a>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section id="collection" class="section">
+    <h2>Featured Collection</h2>
+
+    <div class="collection-grid">
+
+      <div class="product-card" data-name="Midnight Jacket" data-price="199"
+        data-image="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80"
+        data-description="Tailored midnight black jacket crafted for presence.">
+
+        <div class="product-image"
+          style="background-image:url('https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80');">
+        </div>
+
+        <h3>Midnight Jacket</h3>
+      </div>
+
+
+      <div class="product-card" data-name="Obsidian Hoodie" data-price="129"
+        data-image="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80"
+        data-description="Premium heavyweight hoodie with a structured silhouette.">
+
+        <div class="product-image"
+          style="background-image:url('https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80');">
+        </div>
+
+        <h3>Obsidian Hoodie</h3>
+      </div>
+
+
+      <div class="product-card" data-name="Shadow Boots" data-price="249"
+        data-image="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=800&q=80"
+        data-description="Handcrafted black leather boots designed for dominance.">
+
+        <div class="product-image"
+          style="background-image:url('https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=800&q=80');">
+        </div>
+
+        <h3>Shadow Boots</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section dark-section">
+    <div class="about-content">
+      <h2>The Philosophy</h2>
+      <p>
+        NOIRÉ is a statement of restraint and strength.
+        We design with intention — every line, every fabric,
+        every silhouette refined to its purest form.
+      </p>
+    </div>
+  </section>
+
+  <!-- LOOKBOOK -->
+  <section id="lookbook" class="section dark-section">
+    <h2>Lookbook</h2>
+
+    <div class="lookbook-grid">
+      <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=800&q=80"
+        alt="Look 1">
+      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80"
+        alt="Look 2">
+      <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80"
+        alt="Look 3">
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80"
+        alt="Look 4">
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="section dark-section">
+    <h2>Join The Movement</h2>
+
+    <form class="newsletter-form">
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit" class="btn-primary">Subscribe</button>
+    </form>
+
+    <p id="subscribeMessage"></p>
+  </section>
+
+  <!-- PRODUCT MODAL -->
+  <div class="product-modal" id="productModal">
+    <div class="modal-content">
+      <span class="close-modal" id="closeModal">&times;</span>
+      <img id="modalImage" src="" alt="">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription"></p>
+      <span id="modalPrice"></span>
+      <button class="btn-primary" id="addToCartBtn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <span id="closeCart">&times;</span>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+      <h4>Total: $<span id="cartTotal">0</span></h4>
+      <button class="btn-primary">Checkout</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 NOIRÉ. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
